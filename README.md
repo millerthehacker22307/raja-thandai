@@ -1,56 +1,58 @@
-# Raja Thandai — Website
+# Raja Thandai — Website, Lucknow
 
-A polished one-page website for **Raja Thandai**, the iconic thandai shop in Chowk, Lucknow, serving since 1936.
+A one-page website for Raja Thandai, the iconic thandai shop in Chowk, Lucknow, serving thandai since 1936, with its masala hand-ground fresh daily.
 
-## What the site is
+Address: Gole Darwaza Chowk, opposite Santoshi Mata Mandir, Machchhi Bhavan, Lucknow 226003. Phone: +91 96709 61615. Hours: open daily 9:00 AM – 11:00 PM. Live: https://raja-thandai.vercel.app
 
-A single-page, mobile-friendly website with:
+## The Problem
 
-- Hero section with key facts (since 1936, open daily 9:00 AM – 11:00 PM, masala ground fresh daily)
-- About section with an Opening Hours card
-- Menu Highlights — 6 cards, with no prices listed (visitors are asked to check at the counter for today's prices)
-- Photo gallery
-- Visit Us section with address, phone, hours and a Google Maps directions link
-- Enquiry form that opens WhatsApp with a prefilled message
+An iconic thandai shop with nearly ninety years of history needs a simple online presence that shows what it serves, where it is and when it is open. Without a website, new customers learn about it only by word of mouth or by walking past, and regulars have no single place to check the details.
 
-All copy is in clean professional English. Theme: rich maroon with saffron / gold accents.
+## Why I Built It
 
-## Menu highlights on the site
+I built this one-page website for Raja Thandai so the shop has a clean, professional home on the web: its signature thandai, its story, its address, phone and hours in one place, in professional English.
 
-The six cards shown in the Menu Highlights section are:
+## How It Works
 
-- **Signature Thandai** — the classic served since 1936: chilled milk blended with hand-ground thandai masala, cardamom and fennel.
-- **Saffron Thandai** — the signature drink enriched with saffron for its golden colour and rich, festive aroma.
-- **Rose Thandai** — a rose-flavoured variant of the classic: light, fragrant and gently floral.
-- **Hand-Ground Masala** — the heart of every glass: thandai masala prepared fresh daily on a traditional stone grinder.
-- **Dry Fruit Thandai** — a rich blend made with pistachios and cashew nuts, giving the thandai its creamy body and nutty depth.
-- **Traditional Five-Seed Blend** — made with the traditional five seed kernels at the core of the recipe.
+The site is a single static page, `index.html`. It opens with a hero carrying the key facts (since 1936, open daily 9:00 AM – 11:00 PM, masala ground fresh daily), then an about section with an Opening Hours card, six menu highlight cards — Signature Thandai, Saffron Thandai, Rose Thandai, Hand-Ground Masala, Dry Fruit Thandai and the Traditional Five-Seed Blend — a photo gallery, and a Visit Us section with address, phone, hours and a Google Maps directions link. An enquiry form opens WhatsApp with a prefilled message. Prices are not listed on the site; visitors are asked to check at the counter for today's prices. The shop is especially popular during Holi.
 
-## Visitor notes
+## Technologies Used
 
-- Prices are not listed on the site; please ask at the counter for today's prices.
-- The shop is especially popular during Holi — please allow a little extra time during the festival season.
-- The thandai masala is hand-ground daily on a traditional stone grinder, then blended with milk, saffron, pistachios, cashew nuts, cardamom and fennel.
+- HTML and CSS in a single page
+- Vanilla JavaScript
+- No build step and no backend
+- Vercel for hosting
 
-## Business details used
+## Architecture
 
-- **Address:** Gole Darwaza Chowk, opposite Santoshi Mata Mandir, Machchhi Bhavan, Lucknow 226003
-- **Phone:** +91 96709 61615
-- **Hours:** Open daily 9:00 AM – 11:00 PM
-- **Category:** Pure vegetarian traditional beverage shop
+The repository holds `index.html`, the complete one-page website, and this README. There is no build step, no server and no database: the files in the repository are exactly the files that are deployed. The theme is rich maroon with saffron and gold accents.
 
-## Links
+## How to Run It
 
-- **Live site:** https://raja-thandai.vercel.app
-- **Repository:** https://github.com/millerthehacker22307/raja-thandai
+There is no build step. Open `index.html` in a browser, or serve the folder with any static server:
 
-## Facts sources
+```bash
+npx serve .
+```
 
-Details were taken only from public listings and coverage:
+To deploy, import the repository into Vercel.
 
-- Google Places
-- Justdial
-- Hindustan Times
-- Mahindra Sanatkada Lucknow Festival
+## Limitations
 
-No prices or contacts were invented; only facts verified in those public sources are shown.
+- The site is informational only: there is no online ordering or delivery.
+- Menu, address and hours are written into the page, so any change needs an edit to `index.html`.
+- Prices are not listed on the site.
+- There is no content management system.
+
+## What I'd Improve Next
+
+- Add an online ordering or enquiry form for bulk orders.
+- Add more photos of the shop and the thandai being made.
+- Add a map and directions to the shop.
+- Add a way to update the menu and hours without editing the HTML by hand.
+
+## Engineering Decisions
+
+- **A single static page over a framework or CMS:** a thandai shop website needs to load fast and be easy to maintain, so plain HTML/CSS/JS with no build step keeps hosting free and updates simple.
+- **An informational site with a WhatsApp enquiry form over an ordering system:** the shop needed a web presence first, so the site focuses on menu, story and visit information, with enquiries handled on WhatsApp rather than a shop that would need payment and delivery handling.
+- **Details from public listings over invented information:** the address, phone and hours come from public listings and coverage (Google Places, Justdial, Hindustan Times and the Mahindra Sanatkada Lucknow Festival), so the site shows what can actually be verified — and prices are left out rather than guessed.
